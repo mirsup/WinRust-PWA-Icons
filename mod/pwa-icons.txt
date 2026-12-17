@@ -1,0 +1,2 @@
+# Restore missing browser web-app icons on the WinRust taskbar.
+startup PwaIcons = "%LOCALAPPDATA%\WinRust\PwaIcons\PwaIcons.exe"

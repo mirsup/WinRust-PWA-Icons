@@ -1,0 +1,8 @@
+/build/
+/dist/
+*.exe
+*.pdb
+*.zip
+.vs/
+.vscode/
+Thumbs.db
